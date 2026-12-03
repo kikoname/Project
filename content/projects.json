@@ -1,12 +1,66 @@
 [
   {
+    "title": "Cerati",
+    "date": "2026-07-20",
+    "medium": "Acrylic on canvas",
+    "size": "24 × 36 in",
+    "series": "Portraits",
+    "status": "",
+    "featured": true,
+    "description": "“Poder decir adiós es crecer.” (To be able to say goodbye is to grow.) — Gustavo Cerati",
+    "images": [
+      {
+        "image": "/projects/cerati/cerati.webp",
+        "caption": ""
+      }
+    ],
+    "hidden": false,
+    "thumb": "/projects/cerati/cerati-thumb.webp"
+  },
+  {
+    "title": "The Bright Knight",
+    "date": "2026-08-25",
+    "medium": "Acrylic on canvas",
+    "size": "12 × 24 in",
+    "series": "Portraits",
+    "status": "",
+    "featured": true,
+    "description": "Adam West, the cockiest of Batmans.",
+    "images": [
+      {
+        "image": "/projects/the-bright-knight/the-bright-knight.webp",
+        "caption": ""
+      }
+    ],
+    "hidden": false,
+    "thumb": "/projects/the-bright-knight/the-bright-knight-thumb.webp"
+  },
+  {
+    "title": "Frida",
+    "date": "2023-12-15",
+    "medium": "Digital painting (Procreate)",
+    "size": "",
+    "series": "Digital",
+    "status": "Not for sale",
+    "featured": true,
+    "description": "“Pinto autorretratos porque estoy mucho tiempo sola. Me pinto a mí misma porque soy a quien mejor conozco.”\n\n“I paint self-portraits because I am so often alone, because I am the person I know best.” — Frida Kahlo",
+    "images": [
+      {
+        "image": "/projects/frida/frida.webp",
+        "caption": ""
+      }
+    ],
+    "hidden": false,
+    "thumb": "/projects/frida/frida-thumb.webp"
+  },
+  {
     "title": "Siesta en Ocre",
-    "date": "2026-10-12",
+    "date": "2021-10-12",
     "medium": "Oil on canvas",
     "size": "120 × 150 cm",
     "series": "Paintings",
     "status": "Available",
-    "featured": true,
+    "featured": false,
     "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
     "images": [
       {
@@ -31,12 +85,12 @@
   },
   {
     "title": "Blue Hour Market",
-    "date": "2026-08-30",
+    "date": "2021-08-30",
     "medium": "Acrylic on linen",
     "size": "150 × 110 cm",
     "series": "Paintings",
     "status": "Sold",
-    "featured": true,
+    "featured": false,
     "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
     "images": [
       {
@@ -57,7 +111,7 @@
   },
   {
     "title": "Terracotta Saints",
-    "date": "2026-07-04",
+    "date": "2021-07-04",
     "medium": "Oil and pigment on panel",
     "size": "100 × 100 cm",
     "series": "Series: Saints",
@@ -83,12 +137,12 @@
   },
   {
     "title": "Garden of Small Noises",
-    "date": "2026-05-21",
+    "date": "2021-05-21",
     "medium": "Gouache on paper",
     "size": "42 × 59 cm",
     "series": "Works on paper",
     "status": "Available",
-    "featured": true,
+    "featured": false,
     "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
     "images": [
       {
@@ -113,7 +167,7 @@
   },
   {
     "title": "Night Bus to the Coast",
-    "date": "2026-04-02",
+    "date": "2021-04-02",
     "medium": "Acrylic on canvas",
     "size": "180 × 120 cm",
     "series": "Paintings",
@@ -139,12 +193,12 @@
   },
   {
     "title": "Pink Lemonade Riot",
-    "date": "2026-02-14",
+    "date": "2021-02-14",
     "medium": "Oil on canvas",
     "size": "90 × 120 cm",
     "series": "Paintings",
     "status": "Available",
-    "featured": true,
+    "featured": false,
     "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
     "images": [
       {
@@ -165,7 +219,7 @@
   },
   {
     "title": "Abuela's Window",
-    "date": "2025-12-01",
+    "date": "2020-12-01",
     "medium": "Oil on linen",
     "size": "60 × 80 cm",
     "series": "Series: Saints",
@@ -195,7 +249,7 @@
   },
   {
     "title": "Field Notes in Green",
-    "date": "2025-10-18",
+    "date": "2020-10-18",
     "medium": "Mixed media on paper",
     "size": "30 × 40 cm",
     "series": "Works on paper",
@@ -221,7 +275,7 @@
   },
   {
     "title": "Tide Pool Parade",
-    "date": "2025-08-09",
+    "date": "2020-08-09",
     "medium": "Acrylic on canvas",
     "size": "140 × 100 cm",
     "series": "Murals & large format",
@@ -247,7 +301,7 @@
   },
   {
     "title": "The Loud Quiet",
-    "date": "2025-06-22",
+    "date": "2020-06-22",
     "medium": "Oil on canvas",
     "size": "200 × 140 cm",
     "series": "Murals & large format",
