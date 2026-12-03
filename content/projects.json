@@ -1,0 +1,278 @@
+[
+  {
+    "title": "Siesta en Ocre",
+    "date": "2026-10-12",
+    "medium": "Oil on canvas",
+    "size": "120 × 150 cm",
+    "series": "Paintings",
+    "status": "Available",
+    "featured": true,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/siesta-en-ocre/siesta-en-ocre-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/siesta-en-ocre/siesta-en-ocre-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/siesta-en-ocre/siesta-en-ocre-3.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/siesta-en-ocre/siesta-en-ocre-4.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/siesta-en-ocre/siesta-en-ocre-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Blue Hour Market",
+    "date": "2026-08-30",
+    "medium": "Acrylic on linen",
+    "size": "150 × 110 cm",
+    "series": "Paintings",
+    "status": "Sold",
+    "featured": true,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/blue-hour-market/blue-hour-market-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/blue-hour-market/blue-hour-market-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/blue-hour-market/blue-hour-market-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/blue-hour-market/blue-hour-market-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Terracotta Saints",
+    "date": "2026-07-04",
+    "medium": "Oil and pigment on panel",
+    "size": "100 × 100 cm",
+    "series": "Series: Saints",
+    "status": "Available",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/terracotta-saints/terracotta-saints-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/terracotta-saints/terracotta-saints-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/terracotta-saints/terracotta-saints-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/terracotta-saints/terracotta-saints-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Garden of Small Noises",
+    "date": "2026-05-21",
+    "medium": "Gouache on paper",
+    "size": "42 × 59 cm",
+    "series": "Works on paper",
+    "status": "Available",
+    "featured": true,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/garden-of-small-noises/garden-of-small-noises-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/garden-of-small-noises/garden-of-small-noises-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/garden-of-small-noises/garden-of-small-noises-3.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/garden-of-small-noises/garden-of-small-noises-4.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/garden-of-small-noises/garden-of-small-noises-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Night Bus to the Coast",
+    "date": "2026-04-02",
+    "medium": "Acrylic on canvas",
+    "size": "180 × 120 cm",
+    "series": "Paintings",
+    "status": "Private collection",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/night-bus-to-the-coast/night-bus-to-the-coast-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/night-bus-to-the-coast/night-bus-to-the-coast-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/night-bus-to-the-coast/night-bus-to-the-coast-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/night-bus-to-the-coast/night-bus-to-the-coast-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Pink Lemonade Riot",
+    "date": "2026-02-14",
+    "medium": "Oil on canvas",
+    "size": "90 × 120 cm",
+    "series": "Paintings",
+    "status": "Available",
+    "featured": true,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/pink-lemonade-riot/pink-lemonade-riot-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/pink-lemonade-riot/pink-lemonade-riot-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/pink-lemonade-riot/pink-lemonade-riot-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/pink-lemonade-riot/pink-lemonade-riot-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Abuela's Window",
+    "date": "2025-12-01",
+    "medium": "Oil on linen",
+    "size": "60 × 80 cm",
+    "series": "Series: Saints",
+    "status": "Sold",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/abuelas-window/abuelas-window-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/abuelas-window/abuelas-window-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/abuelas-window/abuelas-window-3.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/abuelas-window/abuelas-window-4.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/abuelas-window/abuelas-window-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Field Notes in Green",
+    "date": "2025-10-18",
+    "medium": "Mixed media on paper",
+    "size": "30 × 40 cm",
+    "series": "Works on paper",
+    "status": "Available",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/field-notes-in-green/field-notes-in-green-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/field-notes-in-green/field-notes-in-green-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/field-notes-in-green/field-notes-in-green-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/field-notes-in-green/field-notes-in-green-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "Tide Pool Parade",
+    "date": "2025-08-09",
+    "medium": "Acrylic on canvas",
+    "size": "140 × 100 cm",
+    "series": "Murals & large format",
+    "status": "Available",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/tide-pool-parade/tide-pool-parade-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/tide-pool-parade/tide-pool-parade-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/tide-pool-parade/tide-pool-parade-3.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/tide-pool-parade/tide-pool-parade-1-thumb.webp",
+    "hidden": false
+  },
+  {
+    "title": "The Loud Quiet",
+    "date": "2025-06-22",
+    "medium": "Oil on canvas",
+    "size": "200 × 140 cm",
+    "series": "Murals & large format",
+    "status": "Not for sale",
+    "featured": false,
+    "description": "Placeholder text. A short note about this painting goes here: where the idea came from, the colours, the mood, the story behind it. The painter can replace this from the visual editor.",
+    "images": [
+      {
+        "image": "/projects/the-loud-quiet/the-loud-quiet-1.webp",
+        "caption": ""
+      },
+      {
+        "image": "/projects/the-loud-quiet/the-loud-quiet-2.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/the-loud-quiet/the-loud-quiet-3.webp",
+        "caption": "Detail"
+      },
+      {
+        "image": "/projects/the-loud-quiet/the-loud-quiet-4.webp",
+        "caption": "Detail"
+      }
+    ],
+    "thumb": "/projects/the-loud-quiet/the-loud-quiet-1-thumb.webp",
+    "hidden": false
+  }
+]

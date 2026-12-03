@@ -1,0 +1,59 @@
+{
+  "name": "The Kartoonista",
+  "role": "Painter",
+  "headline": "Colour, loud\nand on purpose.",
+  "tagline": "Placeholder intro. Paintings about everyday scenes, warm light and the small noise of life, made with bold colour and a cartoonist's eye.",
+  "location": "City, Country",
+  "about": [
+    "Placeholder bio. The Kartoonista is a painter working between canvas, paper and walls. This paragraph will introduce who they are, where they come from and what pulls them to paint.",
+    "Second paragraph placeholder: how the work is made, the materials, the influences (cartoons, street signs, family kitchens, markets), and what people should feel in front of a painting.",
+    "Third paragraph placeholder: current projects, studio, and what they are open to (commissions, exhibitions, murals)."
+  ],
+  "portrait": "/projects/about/abuelas-window-1.webp",
+  "statement": "I paint the ordinary until it gets loud.",
+  "exhibitions": [
+    {
+      "year": "2026",
+      "title": "Solo show title (placeholder)",
+      "place": "Gallery name, City"
+    },
+    {
+      "year": "2025",
+      "title": "Group show title (placeholder)",
+      "place": "Art space, City"
+    },
+    {
+      "year": "2024",
+      "title": "Mural commission (placeholder)",
+      "place": "Client, City"
+    },
+    {
+      "year": "2023",
+      "title": "Art fair (placeholder)",
+      "place": "Fair name, City"
+    }
+  ],
+  "email": "hello@example.com",
+  "contactIntro": "For commissions, available works, exhibitions or just to say hi.",
+  "formAction": "",
+  "socials": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://tiktok.com/"
+    },
+    {
+      "name": "Behance",
+      "url": "https://behance.net/"
+    }
+  ],
+  "marquee": [
+    "Paintings",
+    "Works on paper",
+    "Murals",
+    "Commissions open"
+  ]
+}
