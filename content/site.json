@@ -4,13 +4,13 @@
   "headline": "Faces, loud\nand on purpose.",
   "tagline": "Caricature portraits in acrylic and digital paint: musicians, icons and pop-culture heroes, stretched, exaggerated and full of colour.",
   "location": "Milford, Connecticut",
+  "statement": "I paint the ordinary until it gets loud.",
   "about": [
     "Placeholder bio. The Kartoonista is a painter working between canvas, paper and walls. This paragraph will introduce who they are, where they come from and what pulls them to paint.",
     "Second paragraph placeholder: how the work is made, the materials, the influences (cartoons, street signs, family kitchens, markets), and what people should feel in front of a painting.",
     "Third paragraph placeholder: current projects, studio, and what they are open to (commissions, exhibitions, murals)."
   ],
   "portrait": "/projects/about/abuelas-window-1.webp",
-  "statement": "I paint the ordinary until it gets loud.",
   "exhibitions": [
     {
       "year": "2026",
@@ -33,9 +33,8 @@
       "place": "Fair name, City"
     }
   ],
-  "email": "hello@example.com",
+  "email": "kikoname@gmail.com",
   "contactIntro": "For commissions, available works, exhibitions or just to say hi.",
-  "formAction": "",
   "socials": [
     {
       "name": "Instagram",
