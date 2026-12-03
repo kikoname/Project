@@ -1,0 +1,104 @@
+# Visual editor configuration (Pages CMS: https://app.pagescms.org)
+# Images uploaded from the editor land in /projects. A GitHub Action then compresses
+# them to WebP, files them in one folder per project and makes a small thumbnail.
+media:
+  input: projects
+  output: /projects
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date (newest projects show first)
+        type: date
+        required: true
+      - name: medium
+        label: Medium (e.g. Oil on canvas)
+        type: string
+      - name: size
+        label: Size (e.g. 120 × 150 cm)
+        type: string
+      - name: series
+        label: Series / category (used for the filter on the home page)
+        type: select
+        default: Paintings
+        options:
+          values:
+            - Paintings
+            - Works on paper
+            - "Series: Saints"
+            - Murals & large format
+            - Sketchbook
+      - name: status
+        label: Status
+        type: select
+        default: Available
+        options:
+          values:
+            - Available
+            - Sold
+            - Private collection
+            - Not for sale
+      - name: featured
+        label: Featured (shows in the big slideshow at the top of the home page)
+        type: boolean
+        default: false
+      - name: description
+        label: Description
+        type: text
+      - name: images
+        label: Images (the first one is the cover)
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Image
+            type: image
+          - name: caption
+            label: Caption (optional, e.g. Detail)
+            type: string
+      - name: hidden
+        label: Hide from the site (without deleting)
+        type: boolean
+        default: false
+
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    fields:
+      - { name: name, label: Artist name, type: string }
+      - { name: role, label: "Role (e.g. Painter)", type: string }
+      - { name: headline, label: Home page headline (Enter = new line), type: text }
+      - { name: tagline, label: Home page intro, type: text }
+      - { name: location, label: "Based in", type: string }
+      - { name: statement, label: Short artist statement (big quote on About), type: text }
+      - { name: about, label: About (paragraphs), type: text, list: true }
+      - { name: portrait, label: Portrait photo (About page), type: image }
+      - name: exhibitions
+        label: Exhibitions and commissions
+        type: object
+        list: true
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: place, label: "Place (gallery, city)", type: string }
+      - { name: email, label: Email, type: string }
+      - { name: contactIntro, label: Contact page text, type: text }
+      - { name: formAction, label: "Contact form address (optional, e.g. a Formspree link; empty = the form opens an email)", type: string }
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: url, label: Link, type: string }
+      - { name: marquee, label: Words in the moving band on the home page, type: string, list: true }
