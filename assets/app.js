@@ -121,8 +121,8 @@
         const d = x.getImageData(0, 0, 12, 12).data;
         let r = 0, g = 0, b = 0;
         for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; }
-        const n = d.length / 4, mix = (v, p) => Math.round(v / n * 0.42 + p * 0.58);
-        cb(`rgb(${mix(r, 244)}, ${mix(g, 239)}, ${mix(b, 230)})`);
+        const n = d.length / 4, mix = (v, p) => Math.round(v / n * 0.28 + p * 0.72);
+        cb(`rgb(${mix(r, 250)}, ${mix(g, 247)}, ${mix(b, 242)})`);
       } catch (e) { /* ignore */ }
     };
     im.src = src;
