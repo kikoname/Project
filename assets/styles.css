@@ -227,6 +227,7 @@ main { padding-left: var(--rail); }
 .slide-media img {
   width: 100%; height: 100%;
   object-fit: cover;
+  object-position: center 22%;
   transform: scale(1.08);
   transition: transform 7s linear;
 }

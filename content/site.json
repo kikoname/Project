@@ -1,9 +1,9 @@
 {
   "name": "The Kartoonista",
   "role": "Painter",
-  "headline": "Colour, loud\nand on purpose.",
-  "tagline": "Placeholder intro. Paintings about everyday scenes, warm light and the small noise of life, made with bold colour and a cartoonist's eye.",
-  "location": "City, Country",
+  "headline": "Faces, loud\nand on purpose.",
+  "tagline": "Caricature portraits in acrylic and digital paint: musicians, icons and pop-culture heroes, stretched, exaggerated and full of colour.",
+  "location": "Milford, Connecticut",
   "about": [
     "Placeholder bio. The Kartoonista is a painter working between canvas, paper and walls. This paragraph will introduce who they are, where they come from and what pulls them to paint.",
     "Second paragraph placeholder: how the work is made, the materials, the influences (cartoons, street signs, family kitchens, markets), and what people should feel in front of a painting.",
@@ -39,7 +39,7 @@
   "socials": [
     {
       "name": "Instagram",
-      "url": "https://instagram.com/"
+      "url": "https://www.instagram.com/thekartoonista/"
     },
     {
       "name": "TikTok",
@@ -51,9 +51,9 @@
     }
   ],
   "marquee": [
-    "Paintings",
-    "Works on paper",
-    "Murals",
+    "Portraits",
+    "Acrylic on canvas",
+    "Digital painting",
     "Commissions open"
   ]
 }

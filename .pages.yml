@@ -32,6 +32,8 @@ content:
         default: Paintings
         options:
           values:
+            - Portraits
+            - Digital
             - Paintings
             - Works on paper
             - "Series: Saints"
