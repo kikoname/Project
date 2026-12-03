@@ -164,7 +164,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .nav a:hover::after, .nav a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
 .nav a[aria-current="page"]::before {
   content: ''; position: absolute; right: -10px; top: 4px;
-  width: 5px; height: 5px; border-radius: 50%; background: var(--neon-pink);
+  width: 6px; height: 6px; border-radius: 50%; background: var(--neon); box-shadow: 0 0 6px var(--neon);
 }
 .menu-btn { display: none; }
 
